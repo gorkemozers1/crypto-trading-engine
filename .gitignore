@@ -1,0 +1,17 @@
+# Sanal Ortam
+venv/
+.venv/
+
+
+.env
+
+# Veritabanı ve Log Dosyaları
+*.db
+bot_database.db
+trades_log.csv
+*.log
+
+# Python Geçici Dosyaları
+__pycache__/
+*.pyc
+.vscode/
