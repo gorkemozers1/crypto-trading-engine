@@ -38,3 +38,36 @@ When designing the system architecture to withstand unpredictable market volatil
 ---
 
 ## 🏗️ System Architecture & Execution Flow
+
+[ Real-Time Market Data (OHLCV) ]
+│
+▼
+[ Technical Indicators (EMA, RSI) ]
+│
+▼
+[ Signal Analysis (15m) ] ──(Signal Detected?)──► [ NO ] ──► Standby / Wait
+│ Yes
+▼
+[ MTF Trend Filter (1h) ] ──(Trend Conflict?)───► [ YES ] ──► Cancel Signal
+│ No (Confirmed)
+▼
+[ Risk & Capital Checks (Max Positions / Circuit Breaker) ]
+│
+▼
+[ Order Execution & SQLite DB Persistence ]
+│
+▼
+[ Active Position Management & Break-Even Tracking ]
+
+---
+
+## 💻 Tech Stack
+
+* **Language:** Python 3.10+
+* **Exchange Integration:** CCXT (CryptoCurrency eXchange Trading Library)
+* **Data Processing:** Pandas, NumPy
+* **Database:** SQLite3
+* **Environment Management:** `python-dotenv`
+
+⚠️ Disclaimer
+This software is developed strictly for educational, research, and portfolio demonstration purposes. It does not constitute financial advice. Cryptocurrency trading involves substantial financial risk and can lead to capital loss.
