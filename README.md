@@ -148,4 +148,5 @@ When designing the system architecture to withstand unpredictable market volatil
 * **Environment Management:** `python-dotenv`
 
 ⚠️ Disclaimer
-This software is developed strictly for educational, research, and portfolio demonstration purposes. It does not constitute financial advice. Cryptocurrency trading involves substantial financial risk and can lead to capital loss.
+This software is developed strictly for educational, research, and portfolio demonstration purposes. It does not constitute financial advice. Cryptocurrency trading involves substantial financial risk and can lead to capital loss.#   c r y p t o - t r a d i n g - e n g i n e  
+ 
